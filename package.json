@@ -1,0 +1,38 @@
+{
+  "name": "retry-contract",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Check for duplicate writes when a request is replayed.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.js"
+  },
+  "license": "MIT",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ARSXST/retry-contract.git"
+  },
+  "keywords": [
+    "idempotency",
+    "testing",
+    "retry",
+    "race-condition"
+  ]
+}
