@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [0.2.2] - 2027-01-02
+
+### Added
+- `.github/workflows/publish.yml` configured for npm OIDC Trusted Publishing (`id-token: write`, `--provenance`, zero long-lived `NPM_TOKEN` secrets).
+
+### Changed
+- Removed `"private": true` from `package.json` in preparation for the initial `retry-contract` npm publication under public access.
+
 ## [0.2.1] - 2027-01-02
 
 ### Changed

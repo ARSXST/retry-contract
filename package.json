@@ -1,7 +1,6 @@
 {
   "name": "retry-contract",
-  "version": "0.2.1",
-  "private": true,
+  "version": "0.2.2",
   "description": "Dependency-free Node.js contract tests for duplicate writes and idempotent API retries.",
   "type": "module",
   "sideEffects": false,

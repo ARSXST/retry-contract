@@ -41,12 +41,16 @@ The first fixture in [`fixture.js`](fixture.js) checks before inserting without 
 
 ## Installation
 
-> This project is not published to npm yet. Package name and publishing settings are being finalized; see [Releases](https://github.com/ARSXST/retry-contract/releases) for tagged snapshots.
-
-Install directly from GitHub:
+> Package metadata and npm Trusted Publishing (`publish.yml`) are ready for `retry-contract`. Once the initial npm release is published, install from npm:
 
 ```bash
-npm install --save-dev github:ARSXST/retry-contract#v0.2.1
+npm install --save-dev retry-contract
+```
+
+Until then, install directly from GitHub Releases:
+
+```bash
+npm install --save-dev github:ARSXST/retry-contract#v0.2.2
 ```
 
 Or from a local checkout:
