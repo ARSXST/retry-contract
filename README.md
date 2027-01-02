@@ -1,10 +1,14 @@
-# Retry Contract
+<p align="center">
+  <img src="./assets/banner.svg" alt="Retry Contract — Zero-dependency idempotency contract tests for Node.js" width="100%" />
+</p>
 
-[![CI](https://github.com/ARSXST/retry-contract/actions/workflows/ci.yml/badge.svg)](https://github.com/ARSXST/retry-contract/actions/workflows/ci.yml)
-[![Latest Release](https://img.shields.io/github/v/release/ARSXST/retry-contract)](https://github.com/ARSXST/retry-contract/releases)
-[![License](https://img.shields.io/github/license/ARSXST/retry-contract)](LICENSE)
-![Node.js >=24](https://img.shields.io/badge/node-%3E%3D24-339933?logo=node.js&logoColor=white)
-![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+<p align="center">
+  <a href="https://github.com/ARSXST/retry-contract/actions/workflows/ci.yml"><img src="https://github.com/ARSXST/retry-contract/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://github.com/ARSXST/retry-contract/releases"><img src="https://img.shields.io/github/v/release/ARSXST/retry-contract" alt="Latest Release" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/ARSXST/retry-contract" alt="License" /></a>
+  <img src="https://img.shields.io/badge/node-%3E%3D24-339933?logo=node.js&logoColor=white" alt="Node.js >=24" />
+  <img src="https://img.shields.io/badge/dependencies-0-brightgreen" alt="Zero Dependencies" />
+</p>
 
 **Zero-dependency Node.js contract tests that catch duplicate writes, ID drift, and race conditions behind idempotent APIs.**
 
@@ -42,7 +46,7 @@ The first fixture in [`fixture.js`](fixture.js) checks before inserting without 
 Install directly from GitHub:
 
 ```bash
-npm install --save-dev github:ARSXST/retry-contract#v0.2.0
+npm install --save-dev github:ARSXST/retry-contract#v0.2.1
 ```
 
 Or from a local checkout:
@@ -92,6 +96,10 @@ if (!report.ok) {
 - Use **`runRetryContract(adapter, options?)`** in CI reporters or custom scripts when you want a structured `{ ok, requests, operations, writes, concurrency, durationMs, keys, scenarios, error?, cleanupError? }` report.
 
 ## What is tested
+
+<p align="center">
+  <img src="./assets/flow.svg" alt="Four retry contract scenarios: sequential replay, discarded response, concurrent burst, and independent keys" width="100%" />
+</p>
 
 | Scenario | Requests (default) | Expected records | Verified invariants |
 | --- | ---: | ---: | --- |

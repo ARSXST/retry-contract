@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [0.2.1] - 2027-01-02
+
+### Changed
+- Upgraded GitHub Actions workflow to `actions/checkout@v7` and `actions/setup-node@v7` for native Node.js 24 runner execution (removes Node 20 deprecation warnings).
+- Added custom SVG visual header (`assets/banner.svg`) and scenario overview graphic (`assets/flow.svg`) to `README.md`.
+- Updated GitHub install snippet in `README.md` to reference `v0.2.1`.
+
 ## [0.2.0] - 2027-01-02
 
 ### Added

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 220" width="1120" height="220" role="img" aria-label="Retry Contract checks four scenarios and verifies committed count and record ID">
+  <defs>
+    <linearGradient id="f-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="220" rx="14" fill="url(#f-bg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Card 1 -->
+    <rect x="28" y="34" width="218" height="152" rx="10" fill="#090d16" stroke="#334155"/>
+    <text x="48" y="66" font-size="12" font-weight="600" fill="#38bdf8" letter-spacing="0.6">01 · SEQUENTIAL</text>
+    <text x="48" y="96" font-size="17" font-weight="600" fill="#f8fafc">Replay after success</text>
+    <text x="48" y="126" font-size="13.5" fill="#94a3b8">2 calls · same key</text>
+    <rect x="48" y="144" width="146" height="24" rx="5" fill="#0f172a" stroke="#1e293b"/>
+    <text x="60" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#34d399">count === 1 · same ID</text>
+
+    <!-- Card 2 -->
+    <rect x="268" y="34" width="218" height="152" rx="10" fill="#090d16" stroke="#334155"/>
+    <text x="288" y="66" font-size="12" font-weight="600" fill="#818cf8" letter-spacing="0.6">02 · RECOVERY</text>
+    <text x="288" y="96" font-size="17" font-weight="600" fill="#f8fafc">Discarded response</text>
+    <text x="288" y="126" font-size="13.5" fill="#94a3b8">2 calls · missed reply</text>
+    <rect x="288" y="144" width="146" height="24" rx="5" fill="#0f172a" stroke="#1e293b"/>
+    <text x="300" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#34d399">count === 1 · same ID</text>
+
+    <!-- Card 3 -->
+    <rect x="508" y="34" width="218" height="152" rx="10" fill="#090d16" stroke="#334155"/>
+    <text x="528" y="66" font-size="12" font-weight="600" fill="#f59e0b" letter-spacing="0.6">03 · CONCURRENCY</text>
+    <text x="528" y="96" font-size="17" font-weight="600" fill="#f8fafc">Parallel burst</text>
+    <text x="528" y="126" font-size="13.5" fill="#94a3b8">N calls · same key</text>
+    <rect x="528" y="144" width="146" height="24" rx="5" fill="#0f172a" stroke="#1e293b"/>
+    <text x="540" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#34d399">count === 1 · same ID</text>
+
+    <!-- Card 4 -->
+    <rect x="748" y="34" width="218" height="152" rx="10" fill="#090d16" stroke="#334155"/>
+    <text x="768" y="66" font-size="12" font-weight="600" fill="#34d399" letter-spacing="0.6">04 · ISOLATION</text>
+    <text x="768" y="96" font-size="17" font-weight="600" fill="#f8fafc">Independent keys</text>
+    <text x="768" y="126" font-size="13.5" fill="#94a3b8">4 distinct UUID keys</text>
+    <rect x="768" y="144" width="166" height="24" rx="5" fill="#0f172a" stroke="#1e293b"/>
+    <text x="780" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#34d399">4 rows · 4 unique IDs</text>
+
+    <!-- Result pill -->
+    <rect x="988" y="72" width="104" height="76" rx="10" fill="#064e3b" fill-opacity="0.35" stroke="#34d399" stroke-width="1.5"/>
+    <text x="1040" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#34d399">PASS</text>
+    <text x="1040" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" fill="#d1fae5">4 writes</text>
+  </g>
+</svg>
